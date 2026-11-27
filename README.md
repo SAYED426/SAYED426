@@ -36,7 +36,7 @@ I do shadow audits to sharpen my skills and gain experience with real codebases.
 
 ### [Rova — token launch platform](https://github.com/SAYED426/shadow-audits/tree/main/reports/rova)
 
-`2025-02` · `Base`, `Ethereum` · **2 Medium, both confirmed**
+`2025-02` · Sherlock contest · `Base`, `Ethereum` · **2 Medium, both confirmed**
 
 Both findings come from one bug in `Launch.updateParticipation`: a currency-denominated amount written into a token-denominated counter.
 
