@@ -1,57 +1,53 @@
-# Hey, I'm Sayed 👋
+# Sayed 👋
 
-### Smart Contract Developer & Blockchain Security Researcher
+**Smart contract security researcher.** I audit Solidity, break it, and publish the proof.
 
-**[Audit Portfolio →](https://github.com/SAYED426/shadow-audits)** — security reviews with pinned source and a runnable PoC for every finding
+[**Audit Portfolio →**](https://github.com/SAYED426/shadow-audits) · [X](https://x.com/SAYED_701) · [Zealynx](https://academy.zealynx.io/profile/0xSayed)
 
-I've been in the blockchain space for 1+ year, mainly working with **Solidity, EVM, and Foundry**.
+---
 
-* 🔐 Smart Contract Security & Research
-* ⛓️ Solidity & EVM Development
-* 🧪 Foundry & Smart Contract Testing
-* 🏗️ Building DeFi & Web3 Projects
-* 🤖 Building AI Workflows
-* 🛡️ Learning AI Security
+## 🛡️ Audits
 
-### 🛡️ Audits
+Each review pins the source to the audited commit and ships a self-contained Foundry test, so any finding can be reproduced before it is believed.
 
-Public security reviews. Each entry pins the reviewed codebase to the audited commit and ships a PoC that reproduces the bug.
+### Rova — token launch platform
 
-| Protocol | Chain | Date | Findings | Report |
-|---|---|---|---|---|
-| Rova — token launch platform | Base, Ethereum | 2025-02 | 2 Medium | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) |
+`Base` · `Ethereum` · `2025-02` · **2 Medium**
 
-### 🛠️ Projects
+One root cause in `Launch.updateParticipation`: a **currency-denominated** amount written into a **token-denominated** counter. Two exploitable outcomes.
 
-* **[Banking System — Flow Hackathon](https://github.com/SAYED426/BankingSystem-Flow-hackathon)**
-  A blockchain-based banking system built for the Flow Hackathon.
-* **[BankingSystem](https://github.com/SAYED426/BankingSystem)**
-  Smart contract simulating real-world banking operations: deposits, withdrawals, and transfers.
-* **[evm-reverse](https://github.com/SAYED426/evm-reverse)**
-  Tooling to reverse-engineer EVM bytecode into readable Solidity.
-* **[my-ai-auditor](https://github.com/SAYED426/my-ai-auditor)**
-  An AI-assisted smart contract auditing workflow.
+| ID | Finding |
+|:--:|---|
+| **M-1** | `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token |
+| **M-2** | `userTokens` decremented by a currency amount, locking user funds |
 
-### 🔎 Security Research
+[Report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) · [PoCs](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova/test) · [Source](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova)
 
-* **[Zealynx Security Academy Profile](https://academy.zealynx.io/profile/0xSayed)**
+---
 
-### 📝 Writing
+## 🔬 Projects
 
-* **[Flash Loan Attack: How They Work and How to Defend Against Them](https://hackenproof.com/blog/flash-loan-attack)** — HackenProof
+* **[evm-reverse](https://github.com/SAYED426/evm-reverse)** — reverse-engineer EVM bytecode into readable Solidity.
+* **[my-ai-auditor](https://github.com/SAYED426/my-ai-auditor)** — AI-assisted auditing workflow for Solidity.
+* **[BankingSystem](https://github.com/SAYED426/BankingSystem)** — deposits, withdrawals, and transfers, with the accounting to match.
+* **[Banking System — Flow Hackathon](https://github.com/SAYED426/BankingSystem-Flow-hackathon)** — blockchain banking system built for the Flow Hackathon.
 
-### 🛠️ Tech Stack
+## 🧰 Toolbox
 
-* **Blockchain:** Solidity · EVM · Foundry
-* **Tools:** Git · GitHub · Remix · Slither · Bash
-* **Security:** Smart Contract Auditing · DeFi Security · Fuzz Testing
+| | |
+|---|---|
+| **Languages** | Solidity · Bash |
+| **Tooling** | Foundry · Slither · Remix · Git |
+| **Focus** | Accounting invariants · access control · decimal and unit handling · DeFi mechanics |
 
-### Currently Learning
+## ✍️ Writing
 
-* Advanced Smart Contract Security
-* DeFi Protocol Architecture
-* AI Security & AI Agents
+* **[Flash Loan Attacks: How They Work and How to Defend Against Them](https://hackenproof.com/blog/flash-loan-attack)** — HackenProof
 
-### 🔗 Connect
+## 📚 Currently
 
-X: [@SAYED_701](https://x.com/SAYED_701)
+Advanced smart contract security · DeFi protocol architecture · AI security and agent workflows
+
+## 📫 Contact
+
+X — [@SAYED_701](https://x.com/SAYED_701)
