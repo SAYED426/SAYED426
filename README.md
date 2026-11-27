@@ -2,6 +2,8 @@
 
 ### Smart Contract Developer & Blockchain Security Researcher
 
+**[Audit Portfolio →](https://github.com/SAYED426/shadow-audits)** — security reviews with pinned source and a runnable PoC for every finding
+
 I've been in the blockchain space for 1+ year, mainly working with **Solidity, EVM, and Foundry**.
 
 * 🔐 Smart Contract Security & Research
@@ -10,6 +12,14 @@ I've been in the blockchain space for 1+ year, mainly working with **Solidity, E
 * 🏗️ Building DeFi & Web3 Projects
 * 🤖 Building AI Workflows
 * 🛡️ Learning AI Security
+
+### 🛡️ Audits
+
+Public security reviews. Each entry pins the reviewed codebase to the audited commit and ships a PoC that reproduces the bug.
+
+| Protocol | Chain | Date | Findings | Report |
+|---|---|---|---|---|
+| Rova — token launch platform | Base, Ethereum | 2025-02 | 2 Medium | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) |
 
 ### 🛠️ Projects
 
