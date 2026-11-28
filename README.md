@@ -40,12 +40,10 @@ I do shadow audits to sharpen my skills and gain experience with real codebases.
 
 Both findings come from one bug in `Launch.updateParticipation`: a currency-denominated amount written into a token-denominated counter.
 
-| Finding | Effect |
-|---|---|
-| **M-1** — `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | user receives 4000 tokens against a 3000 cap |
-| **M-2** — `userTokens` decremented by a currency amount | allocation is undercounted; a later cancellation underflows and funds are stuck |
-
-[Audit folder in shadow-audits](https://github.com/SAYED426/shadow-audits/tree/main/reports/rova) · [Report + runnable PoCs](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) · [Source at the audited commit](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova)
+| Finding | Report | PoC | Target |
+|---|---|---|:---:|
+| **M-1** — `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M1_MaxTokenBypass.t.sol) | [codebases/rova](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova) |
+| **M-2** — `userTokens` decremented by a currency amount, locking user funds | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M2_UserTokensAccounting.t.sol) | |
 
 ---
 
