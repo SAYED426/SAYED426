@@ -40,10 +40,10 @@ I do shadow audits to sharpen my skills and gain experience with real codebases.
 
 Both findings come from one bug in `Launch.updateParticipation`: a currency-denominated amount written into a token-denominated counter.
 
-| Finding | Report | PoC | Target |
+| Finding | Write up | PoC | Target |
 |---|---|---|:---:|
-| **M-1** — `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M1_MaxTokenBypass.t.sol) | [codebases/rova](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova) |
-| **M-2** — `userTokens` decremented by a currency amount, locking user funds | [report](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/report.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M2_UserTokensAccounting.t.sol) | |
+| **M-1** — `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/findings/M1_MaxTokenAmountPerUser_Bypass.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M1_MaxTokenBypass.t.sol) | [codebases/rova](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova) |
+| **M-2** — `userTokens` decremented by a currency amount, locking user funds | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/findings/M2_UserTokens_Accounting.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M2_UserTokensAccounting.t.sol) | |
 
 ---
 
