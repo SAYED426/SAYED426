@@ -45,6 +45,15 @@ Both findings come from one bug in `Launch.updateParticipation`: a currency-deno
 | **M-1** — `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/findings/M1_MaxTokenAmountPerUser_Bypass.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M1_MaxTokenBypass.t.sol) | [codebases/rova](https://github.com/SAYED426/shadow-audits/tree/main/codebases/rova) |
 | **M-2** — `userTokens` decremented by a currency amount, locking user funds | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/rova/findings/M2_UserTokens_Accounting.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/rova/test/Launch.PoC_M2_UserTokensAccounting.t.sol) | |
 
+### [Vultisig — threshold-signature wallet](https://github.com/SAYED426/shadow-audits/tree/main/reports/2024-06-vultisig)
+
+`2024-06` · Code4rena contest · `Ethereum` · **1 High, 1 Medium**
+
+| Finding | Write up | PoC | Target |
+|---|---|---|:---:|
+| **H-1** — unwhitelisted buyers (index `0`) pass the whitelist check | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/2024-06-vultisig/findings/H1_WhitelistIndexZeroBypass.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/2024-06-vultisig/hardhat-vultisig/test/VultisigWhitelist.H1.t.sol) | [codebases/2024-06-vultisig](https://github.com/SAYED426/shadow-audits/tree/main/codebases/2024-06-vultisig) |
+| **M-2** — transferring the position NFT resets `maxCapPerUser` | [write up](https://github.com/SAYED426/shadow-audits/blob/main/reports/2024-06-vultisig/findings/M2_NftTransferMaxCapBypass.md) | [PoC](https://github.com/SAYED426/shadow-audits/blob/main/codebases/2024-06-vultisig/test/ILOPool.PoC_M2_NftTransferCapBypass.t.sol) | |
+
 ---
 
 ## Writing
